@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог духов</title>
+  <style>
+    body { font-family: Arial; background: #f5f5f5; }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 15px;
+      border-radius: 10px;
+      width: 200px;
+      display: inline-block;
+    }
+    .price { color: green; font-weight: bold; }
+    .out { color: red; }
+  </style>
+</head>
+<body>
+
+<h1>Каталог духов</h1>
+
+<div class="card">
+  <h3>Dior Sauvage</h3>
+  <p class="price">35 000 ₸</p>
+  <p>В наличии: 5 шт.</p>
+</div>
+
+<div class="card">
+  <h3>Chanel No.5</h3>
+  <p class="price">50 000 ₸</p>
+  <p class="out">Нет в наличии</p>
+</div>
+
+</body>
+</html>
